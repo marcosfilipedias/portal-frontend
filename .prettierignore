@@ -1,0 +1,17 @@
+# Build outputs
+dist/
+build/
+out-tsc/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Misc
+*.log
+.DS_Store
+coverage/
+.angular/
